@@ -11,7 +11,7 @@ This add-on gives you the option of having background music specially designed t
 The theme can be downloaded automatically from the Batocera or Retrobat content downloader.  
 Theme github link: *https://github.com/Snapouille/es-theme-Animatics-DX/blob/master/README.md*
 
-***You have to put the folder "zzz-DX-Music" directly in the theme folder:***
+***You have to put the folder "zzz-DX_Add-On" directly in themes folder:***
 
     RETROBAT:     \retrobat\emulationstation\.emulationstation\themes\
     BATOCERA:     \userdata\themes\
@@ -26,7 +26,7 @@ Cet add-on vous permet d'avoir une musique d'ambiance spécialement conçue pour
 Le thème peut être téléchargé automatiquement à partir du téléchargeur de contenu Batocera ou Retrobat.  
 Lien github du thème : *https://github.com/Snapouille/es-theme-Animatics-DX/blob/master/README.md*
 
-***Vous devez placer le dossier "zzz-DX-Music" directement dans le dossier du thème:***
+***Vous devez placer le dossier "zzz-DX_Add-On" directement dans le dossier des thèmes:***
  
     RETROBAT:     \retrobat\emulationstation\.emulationstation\themes\
     BATOCERA:     \userdata\themes\
@@ -47,9 +47,4 @@ Lien github du thème : *https://github.com/Snapouille/es-theme-Animatics-DX/blo
 ![2024-01-23 21_41_16-@justjuice187 - Discord copie](https://github.com/Snapouille/es-theme-Animatics-DX-Music/assets/105559045/997253c1-c69f-43b8-8817-e1caba71d5cb)  
 
 **V 0.1 - (2024 01 23) - Initialization**  
-**V 0.2 - (2024 02 06) - Add New Songs**  
-**V 0.3 - (2024 03 16) - Add New Songs**  
-**V 0.4 - (2024 04 14) - Add New Songs**  
-**V 0.5 - (2024 11 13) - Add New Songs**   
-**V 0.6 - (2024 12 03) - Add New Songs**   
-**V 0.7 - (2025 05 13) - Add Nomado-DX Theme**   
+**V 0.2 - (2025 05 13) - Add Nomado-DX Theme**   
